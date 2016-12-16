@@ -1,7 +1,7 @@
 ## 个人信息
 联系方式：
 >
-**`手机`**：13611014072  &nbsp; |  **`微信`**：liuzhiqiangruc &nbsp;&nbsp;| **`邮箱`**：liuzhiqiangruc@126.com  
+**`手机`**：13611014072  &nbsp; | &nbsp; **`邮箱`**：liuzhiqiangruc@126.com  
 
 教育背景：
  > 2008.9 ~ 2010.7 | 硕士 | 中国人民大学 | 情报学  
@@ -10,7 +10,7 @@
 ## 技术专长：
  > 领域 ： 大数据 | 机器学习 | 推荐系统 | 精准营销    
  专长 ： 数据驱动的业务优化， 机器学习算法实现及性能调优   
- 算法 ：`TopicModel``TreeBasedModel``LinearModel``Embedding``GMM``Clustering``NN`...  
+ 算法 ：`TopicModel``TreeBasedModel``LinearModel``Neural Network``GMM``Clustering`...  
  工程 ：`Linux``GNU C``gdb``Algorithm``Python``Bash``Hadoop``MR`...      
  学术 ： [From Online Behaviors to Offline Retailing](http://www.kdd.org/kdd2016/papers/files/adf0514-luoA.pdf)   *KDD2016*  
  开源 ： <http://github.com/liuzhiqiangruc/dml>  
