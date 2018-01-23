@@ -11,8 +11,8 @@
 ## 技术专长：
  > 领域 ：机器学习  | 推荐系统 | 精准营销 | 金融风控   
  擅长 ：业务建模，及基于机器学习的业务优化   
- 算法 ：`TopicModel``TreeBasedModel``GLM``Embedding``GMM``DeepNeuralNetwork`...   
- 工程 ：`Linux``GNU C``gdb``Algorithm``Python``Hadoop``Map Reduce`...      
+ 算法 ：`TopicModel` `TreeBasedModel` `GLM` `Embedding` `GMM` `DeepNeuralNetwork`...   
+ 工程 ：`Linux` `GNU C` `gdb` `Algorithm` `Python` `Hadoop` `Map Reduce`...      
  论文 ： [From Online Behaviors to Offline Retailing](http://www.kdd.org/kdd2016/papers/files/adf0514-luoA.pdf)   *KDD2016*  
  开源 ： <http://github.com/liuzhiqiangruc/dml>  
 
@@ -61,7 +61,7 @@ __百度音乐推荐系统__ *(2012.8 ~ 2014.6),*&nbsp;&nbsp;&nbsp;&nbsp; 推荐
 实现对用户的音乐消费行为的理解及预测，构建统一的音乐`推荐引擎`，实现在不同场景及  
 上下文环境下的精准音乐推荐服务。
 * __使用技术__：  
-`Hadoop``CF``LFM``Word2Vec``Kmeans``GBDT``LR``PageRank`...
+`Hadoop` `CF` `LFM` `Word2Vec` `Kmeans` `GBDT` `LR` `PageRank`...
 * __成果__：  
 · 一套结合`在线、近线、离线计算`的推荐系统解决方案  
 · 用户有效完整试听提升**100%**以上  
@@ -74,7 +74,7 @@ __推荐数据平台__ *(2010.8 ~ 2012.6),*&nbsp;&nbsp;&nbsp;&nbsp; 研发工程
 梳理商品推荐系统的`数据依赖`，对推荐数据平台进行`重构与优化`。  
 对整体ETL过程进行`分层、抽象与模块化`， 优化ETL实现过程。  
 * __使用技术__：  
-`Hadoop``Hive``Java``Perl``Python``Item CF``LR`...  
+`Hadoop` `Hive` `Java` `Perl` `Python` `Item CF` `LR`...  
 * __成果__：  
 · 统一的离线数据 ETL 计算及调度  
 · 核心推荐算法计算效率提升__400%__  
