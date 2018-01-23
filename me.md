@@ -50,7 +50,7 @@ __消费心理洞察__ *(2015.1 ~ 2016.8),*&nbsp;&nbsp;&nbsp;&nbsp; 技术负责
 `Hadoop` `GMM` `Spacial Topic Model`  
 `Hierarchical Topic Model` `Mutil modal clustering`...
 * __成果__：  
-· 商场收益 : 单日GMV提升**20%**以上  
+· 商场收益 : 单日GMV提升 **20%** 以上  
 · Paper &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: [From Online Behaviors to Offline Retailing](http://www.kdd.org/kdd2016/papers/files/adf0514-luoA.pdf) *KDD 2016*   
 · 发明专利 : [一种基于大数据的多领域交叉推荐装置](http://cpquery.sipo.gov.cn/txnQueryBibliographicData.do?select-key:shenqingh=2015109797837&select-key:gonggaobj=1&select-key:backPage=http%3A%2F%2Fcpquery.sipo.gov.cn%2FtxnQueryOrdinaryPatents.do%3Fselect-key%3Ashenqingh%3D2015109797837%26select-key%3Azhuanlimc%3D%26select-key%3Ashenqingrxm%3D%26select-key%3Azhuanlilx%3D%26select-key%3Ashenqingr_from%3D%26select-key%3Ashenqingr_to%3D%26inner-flag%3Aopen-type%3Dwindow%26inner-flag%3Aflowno%3D1471000543856&inner-flag:open-type=window&inner-flag:flowno=1471002580819)  
 
@@ -64,8 +64,8 @@ __百度音乐推荐系统__ *(2012.8 ~ 2014.6),*&nbsp;&nbsp;&nbsp;&nbsp; 推荐
 `Hadoop` `CF` `LFM` `Word2Vec` `Kmeans` `GBDT` `LR` `PageRank`...
 * __成果__：  
 · 一套结合`在线、近线、离线计算`的推荐系统解决方案  
-· 用户有效完整试听提升**100%**以上  
-· 用户日均在线时长增加**100%**以上  
+· 用户有效完整试听提升 **100%** 以上  
+· 用户日均在线时长增加 **100%** 以上  
 · 专利 ：[多媒体文件的推荐方法和推荐服务器](http://cpquery.sipo.gov.cn/txnQueryBibliographicData.do?select-key:shenqingh=201310156444X&select-key:gonggaobj=1&select-key:backPage=http%3A%2F%2Fcpquery.sipo.gov.cn%2FtxnQueryOrdinaryPatents.do%3Fselect-key%3Ashenqingh%3D%26select-key%3Azhuanlimc%3D%25E5%25A4%259A%25E5%25AA%2592%25E4%25BD%2593%25E6%2596%2587%25E4%25BB%25B6%25E7%259A%2584%25E6%258E%25A8%25E8%258D%2590%25E6%2596%25B9%25E6%25B3%2595%25E5%2592%258C%25E6%258E%25A8%25E8%258D%2590%25E6%259C%258D%25E5%258A%25A1%25E5%2599%25A8%26select-key%3Ashenqingrxm%3D%26select-key%3Azhuanlilx%3D%26select-key%3Ashenqingr_from%3D%26select-key%3Ashenqingr_to%3D%26inner-flag%3Aopen-type%3Dwindow%26inner-flag%3Aflowno%3D1471002441975&inner-flag:open-type=window&inner-flag:flowno=1471002501719)
 
 __推荐数据平台__ *(2010.8 ~ 2012.6),*&nbsp;&nbsp;&nbsp;&nbsp; 研发工程师&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;__阿里巴巴__  
